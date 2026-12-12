@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aradığınız sayfa bulunamadı — Şiddetin Farkında Ol.">
+  <title>Sayfa Bulunamadı — Şiddetin Farkında Ol</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Ana içeriğe geç</a>
+
+<div class="navbar-wrap">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>Şiddetin Farkında Ol</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="farkindalik.html">Farkındalık & Bilim</a>
+        <a href="araclar.html">Test & Araçlar</a>
+        <a href="gunluk.html">Duygusal Günlük</a>
+        <a href="haklar-ve-destek.html">Haklar & Destek</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
+        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
+          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+
+<section class="calm-404">
+  <div class="container" style="max-width:560px;">
+    <div class="calm-404-num" aria-hidden="true">404</div>
+    <svg viewBox="0 0 180 78" width="160" height="70" style="margin:-14px auto 12px;display:block" aria-hidden="true">
+      <path d="M26 52 C42 20, 74 20, 92 42 C108 60, 140 58, 154 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M74 36 C78 18, 94 14, 102 26 C110 14, 126 18, 126 36 C126 50, 110 56, 102 56 C90 56, 74 50, 74 36 Z" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>
+      <circle cx="94" cy="36" r="2" fill="currentColor"/>
+      <circle cx="110" cy="36" r="2" fill="currentColor"/>
+      <path d="M98 42 Q102 45 106 42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <h1 style="font-size:2rem;margin-bottom:10px;">Aradığın sayfa <em>burada değil</em>.</h1>
+    <p style="color:var(--ink-soft);margin-bottom:26px;">
+      Bağlantı taşınmış olabilir ya da küçük bir yazım hatası vardır. Derin bir nefes al ve güvenle ana sayfaya dön.
+    </p>
+    <div class="flex-wrap" style="justify-content:center;">
+      <a href="../index.html" class="btn btn-ghost">Ana Sayfaya Dön <span class="btn-arrow">→</span></a>
+      <a href="araclar.html#nefes" class="btn btn-primary">Nefes Egzersizi <span class="btn-arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="floating-safety no-print">
+  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+</div>
+
+<div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
+    </div>
+    <div class="prose">
+      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
+      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+    </div>
+    <div class="flex-wrap mt-2">
+      <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="farkindalik.html">Farkındalık &amp; Bilim</a></li>
+          <li><a href="araclar.html">Test &amp; İnteraktif Araçlar</a></li>
+          <li><a href="gunluk.html">Duygusal Takip Günlüğü</a></li>
+          <li><a href="haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Acil Destek</h4>
+        <ul>
+          <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
+          <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
+          <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
+          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
+      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/common.js"></script>
+</body>
+</html>

@@ -1,208 +1,306 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Psikolojik ve duygusal şiddete karşı toplumsal ve bilişsel farkındalık projesi. Şiddetin farkında ol, duygularını takip et.">
-<title>Şiddetin Farkında Ol — Psikolojik Şiddet Farkındalık Projesi</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Psikolojik ve duygusal şiddete karşı bilimsel temelli, organik ve gizlilik odaklı farkındalık platformu.">
+  <title>Ana Sayfa — Şiddetin Farkında Ol</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a href="#main" class="skip-link">Ana içeriğe geç</a>
 
-<!-- NAVİGASYON -->
-<header class="navbar">
-  <div class="container nav-inner">
-    <a href="#top" class="logo">🧠 <span>Şiddetin Farkında Ol</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat">☰</button>
-    <nav class="nav-links" id="navLinks">
-      <a href="#nedir">Nedir?</a>
-      <a href="#turler">Türler</a>
-      <a href="#bayraklar">Kırmızı Bayraklar</a>
-      <a href="#test">Kendini Test Et</a>
-      <a href="#takip">Duygusal Takip</a>
-      <a href="#kaynaklar">Ne Yapmalı?</a>
-    </nav>
-  </div>
-</header>
+<div class="navbar-wrap">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>Şiddetin Farkında Ol</span>
+      </a>
 
-<!-- HERO -->
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="index.html" class="active" aria-current="page">Ana Sayfa</a>
+        <a href="pages/farkindalik.html">Farkındalık & Bilim</a>
+        <a href="pages/araclar.html">Test & Araçlar</a>
+        <a href="pages/gunluk.html">Duygusal Günlük</a>
+        <a href="pages/haklar-ve-destek.html">Haklar & Destek</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
+        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
+          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+
 <section class="hero" id="top">
-  <div class="container hero-inner">
-    <p class="hero-eyebrow">Toplumsal Farkındalık Projesi</p>
-    <h1>Görünmez yaraları <span class="accent">görünür</span> kıl.</h1>
-    <p class="hero-text">
-      Psikolojik ve duygusal şiddet iz bırakmaz — ama izler. Bu site; şiddeti tanıman,
-      duygularını takip etmen ve gerektiğinde yardım istemen için hazırlandı.
-      Morarana kadar beklemene gerek yok.
-    </p>
-    <div class="hero-actions">
-      <a href="#test" class="btn btn-primary">Öz-değerlendirmeye Başla</a>
-      <a href="#takip" class="btn btn-ghost">Duygularını Takip Et</a>
-    </div>
-    <div class="hero-stats">
-      <div class="stat"><strong>1/3</strong><span>kadın hayatında psikolojik şiddet yaşar*</span></div>
-      <div class="stat"><strong>3/10</strong><span>olgu fiziksel şiddet öncesi işaretleri gözden kaçırır*</span></div>
-      <div class="stat"><strong>%100</strong><span>tanınabilir ve önlenebilir</span></div>
-    </div>
-    <p class="hero-note">*Kaynak: Dünya Sağlık Örgütü (WHO) ev içi şiddet raporları</p>
-  </div>
-</section>
-
-<!-- NEDİR -->
-<section class="section" id="nedir">
   <div class="container">
-    <p class="eyebrow">01 — Tanım</p>
-    <h2>Psikolojik şiddet nedir?</h2>
-    <div class="grid-2">
-      <div>
-        <p>
-          Psikolojik (duygusal) şiddet; bir kişinin özgüvenini, kimliğini ve
-          gerçeklik algısını sistematik olarak aşındıran davranışlar bütünüdür.
-          İz yapmaz, ses çıkarmaz — tam da bu yüzden <strong>fark edilmesi en zor</strong>
-          şiddet türüdür.
-        </p>
-        <p>
-          En tehlikeli yanı ise <em>normalize edilmesidir</em>: "Kıskanıyor çünkü seviyor",
-          "Ağzı serttir ama kalbi iyi" gibi kalıplar, şiddeti sevgi kılıfına sokar.
-          Bu projenin amacı tam da bu bilişsel kör noktayı açmak.
-        </p>
-      </div>
-      <div class="quote-card">
-        <blockquote>
-          "Yara görünmeyince, insan yaralı olmadığına inandırılır.
-          Farkındalık, iyileşmenin ilk adımıdır."
-        </blockquote>
-        <p class="quote-note">— Proje manifestosu</p>
+    <div class="hero-canvas">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Bilimsel Temelli Farkındalık Platformu</span>
+          <h1>Görünmez yaraları <span class="highlight-terra">görünür</span> kıl, <em>zihnini koru</em>.</h1>
+          <p class="hero-lead">
+            Psikolojik ve duygusal şiddet morluk bırakmaz; ancak özgüveni, gerçeklik algısını ve bedensel sağlığı sessizce aşındırır.
+            Bu alan; şiddetin sevgi kılıfına gizlenmiş biçimlerini tanıman, deneyimini dört bilimsel boyutta değerlendirmen ve güvenle kayıt tutman için hazırlandı.
+          </p>
+          <div class="hero-actions">
+            <a href="pages/araclar.html#test" class="btn btn-primary">
+              Öz-Değerlendirmeye Başla <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+            <a href="pages/farkindalik.html" class="btn btn-ghost">
+              Bilimsel Rehber &amp; Çark <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- NeuroFlow ilhamlı yüzen sparkline + editoryal veriler -->
+        <div class="hero-panel">
+          <div class="spark-card">
+            <div class="spark-head">
+              <span id="homeSparkTitle">Duygusal Denge Takibi</span>
+              <a href="pages/gunluk.html" class="spark-link" title="Duygusal Günlüğe Git" aria-label="Duygusal Günlüğe Git">→</a>
+            </div>
+            <svg id="homeSparkSvg" class="spark-svg" viewBox="0 0 280 82" role="img" aria-label="Duygusal takip önizleme grafiği"></svg>
+            <div class="spark-days" id="homeSparkDays">
+              <span>Pzt</span><span>Sal</span><span>Çar</span><span>Per</span><span>Cum</span><span>Cmt</span><span>Paz</span>
+            </div>
+          </div>
+
+          <div class="mini-metrics">
+            <div class="mini-metric">
+              <strong>%28,2</strong>
+              <span>Türkiye'de yaşam boyu en yaygın şiddet türü: psikolojik şiddet.</span>
+              <small>TÜİK Araştırması, 2024</small>
+            </div>
+            <div class="mini-metric">
+              <strong>%72</strong>
+              <span>Fiziksel şiddete de uğrayanlarda psikolojik şiddeti daha yıkıcı bulanlar.</span>
+              <small>Follingstad vd., 1990</small>
+            </div>
+            <div class="mini-metric">
+              <strong>%47,7</strong>
+              <span>Yaşadığı son şiddet olayını kimseye anlatmayan kadınların oranı.</span>
+              <small>TÜİK, 2024</small>
+            </div>
+            <div class="mini-metric">
+              <strong>%53</strong>
+              <span>İlişkideki sürekli korkunun fiziksel şiddetten bağımsız psikolojik kaynağı.</span>
+              <small>Sackett &amp; Saunders, 1999</small>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- TÜRLER -->
+<!-- SOUL PSYCHOTHERAPY İLHAMLI 3 TONLU ADAÇAYI ADIMLAR -->
+<section class="section" style="padding-top:20px;">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Başlamak İçin Üç Adım</span>
+        <h2>İyileşme düz bir çizgi değil, <em>bir döngü de olmak zorunda değil</em>.</h2>
+      </div>
+      <p class="section-intro">Nereden başlayacağını bilmiyorsan kendi hızında ilerle. Her araç tarayıcında gizli çalışır; hiçbir bilgin dışarı aktarılmaz.</p>
+    </div>
+
+    <div class="tonal-steps">
+      <a href="pages/farkindalik.html" class="tonal-card tone-1">
+        <div class="tonal-top">
+          <span class="tonal-num">01</span>
+          <span class="tonal-badge-icon" aria-hidden="true">◎</span>
+        </div>
+        <div>
+          <h3>Adını Koy &amp; Anla</h3>
+          <p>İnteraktif Duluth Güç ve Kontrol Çarkı, manipülasyon sözlüğü ve Türkiye verileriyle deseni tanı.</p>
+        </div>
+        <span class="tonal-go" aria-hidden="true">↗</span>
+      </a>
+
+      <a href="pages/araclar.html" class="tonal-card tone-2">
+        <div class="tonal-top">
+          <span class="tonal-num">02</span>
+          <span class="tonal-badge-icon" aria-hidden="true">◈</span>
+        </div>
+        <div>
+          <h3>Kendini Değerlendir</h3>
+          <p>4 boyutlu öz-değerlendirme testi, 16 kırmızı bayrak tarayıcısı, senaryo simülatörü ve 4-7-8 nefes aracı.</p>
+        </div>
+        <span class="tonal-go" aria-hidden="true">↗</span>
+      </a>
+
+      <a href="pages/gunluk.html" class="tonal-card tone-3">
+        <div class="tonal-top">
+          <span class="tonal-num">03</span>
+          <span class="tonal-badge-icon" aria-hidden="true">✦</span>
+        </div>
+        <div>
+          <h3>Güvenle Kaydet &amp; Koru</h3>
+          <p>Yerel PIN korumalı duygusal takip günlüğü, trend grafiği ve 6284 yasal haklar / güvenlik planı.</p>
+        </div>
+        <span class="tonal-go" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <div class="editorial-divider" aria-hidden="true"><span class="divider-star">✦</span></div>
+
+    <div class="grid-2" id="nedir">
+      <div class="prose">
+        <span class="eyebrow">01 — Bilişsel Kör Nokta</span>
+        <h2 style="margin-top:12px;margin-bottom:18px;font-size:clamp(1.65rem,2.9vw,2.2rem);">Psikolojik şiddet <em>nedir?</em></h2>
+        <p>
+          Psikolojik (duygusal) şiddet; bir kişinin <strong>benlik saygısını, özgür iradesini, kimliğini ve gerçeklik algısını</strong>
+          sistematik olarak zedeleyen sözel ve davranışsal tutumlar bütünüdür. İz bırakmadığı ve gündelik ilişki kalıplarının içine sızdığı için
+          fark edilmesi en zor, ancak ruhsal ve bedensel etkileri son derece yıkıcı olan şiddet biçimidir.
+        </p>
+        <p>
+          Akademik literatür (Orbay, 2022), psikolojik şiddetin iki ana kanaldan işlediğini ortaya koyar:
+          <strong>söylem yoluyla</strong> (hakaret, alay, tehdit, suçlama, özel hayatı ifşa) ve
+          <strong>eylem yoluyla</strong> (sosyal izolasyon, konum/telefon denetimi, kıyafete müdahale, görmezden gelme).
+        </p>
+        <p>
+          En tehlikeli yanı ise <em>sevgi kılıfıyla normalleştirilmesidir</em>: "Kıskanıyor çünkü çok seviyor" gibi kalıplar baskıyı romantikleştirir.
+          Araştırmalar, erken dönemdeki sözel saldırganlığın ilerleyen süreçte fiziksel şiddetin en güçlü habercilerinden biri olduğunu gösterir.
+        </p>
+      </div>
+      <div>
+        <div class="quote-card">
+          <blockquote>
+            "Yara görünmeyince, insan yaralı olmadığına inandırılır.
+            Adını koyabilmek, görünmez şiddete karşı ilk özgürleşme adımıdır."
+          </blockquote>
+          <p class="quote-note">— Proje Manifestosu · Şiddetin Farkında Ol</p>
+        </div>
+        <div class="callout callout-info mt-2">
+          <h4>Anlaşmazlık değil, tek yönlü güç deseni</h4>
+          <p>Her ilişkide tartışma ve öfke yaşanabilir. Psikolojik şiddeti sağlıklı çatışmadan ayıran temel unsur; <strong>tek taraflı kontrol, tekrarlayan yıldırma ve karşı tarafı güçsüzleştirme</strong> desenidir.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KAMUFLE OLMUŞ BİÇİMLER -->
 <section class="section section-alt" id="turler">
   <div class="container">
-    <p class="eyebrow">02 — Bilişsel Farkındalık</p>
-    <h2>Şiddetin kamufle olmuş halleri</h2>
-    <p class="section-intro">Aşağıdaki kartlara tıklayarak her birinin nasıl çalıştığını gör.</p>
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">02 — Kamufle Olmuş Biçimler</span>
+        <h2>Şiddet hangi <span class="highlight-terra">kılıklara</span> girer?</h2>
+      </div>
+      <p class="section-intro">Kartlara tıklayarak her bir taktiğin nasıl işlediğini, gündelik konuşmada hangi cümlelerin arkasına saklandığını ve bilimsel karşılığını incele.</p>
+    </div>
     <div class="cards" id="turlerGrid"></div>
   </div>
 </section>
 
-<!-- KIRMIZI BAYRAKLAR -->
-<section class="section" id="bayraklar">
+<!-- ACİL DESTEK BANDI -->
+<section class="section" id="hizli-destek">
   <div class="container">
-    <p class="eyebrow">03 — Erken Tanı</p>
-    <h2>Kırmızı bayraklar</h2>
-    <p class="section-intro">
-      Aşağıdaki ifadelerden kaçı sana tanıdık geliyor? Dürüst ol — bu liste kimseyi suçlamak için değil,
-      <strong>deseni görmek</strong> için var. İşaretlediklerini aşağıdaki özet kutusunda izle.
-    </p>
-    <div class="flags-layout">
-      <div class="flags-list" id="flagsList"></div>
-      <aside class="flags-summary" id="flagsSummary">
-        <h3>İşaretlediklerin</h3>
-        <p class="summary-count"><span id="flagCount">0</span> / 12</p>
-        <div class="summary-bar"><div class="summary-fill" id="flagFill"></div></div>
-        <p class="summary-msg" id="flagMsg">Henüz işaretleme yapmadın.</p>
-        <button class="btn btn-ghost btn-sm" id="flagReset">Sıfırla</button>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- TEST -->
-<section class="section section-alt" id="test">
-  <div class="container">
-    <p class="eyebrow">04 — Öz-değerlendirme</p>
-    <h2>Kendini test et</h2>
-    <p class="section-intro">
-      10 soruluk bu test bir <strong>tanı koymaz</strong>; ilişkende veya çevrende psikolojik şiddet
-      deseni olup olmadığına dair bilişsel bir ayna tutar.
-    </p>
-    <div class="quiz-box" id="quizBox">
-      <div class="quiz-progress"><div class="quiz-progress-fill" id="quizFill"></div></div>
-      <p class="quiz-counter" id="quizCounter"></p>
-      <h3 class="quiz-question" id="quizQuestion"></h3>
-      <div class="quiz-options" id="quizOptions"></div>
-    </div>
-    <div class="quiz-result hidden" id="quizResult">
-      <h3>Sonucun</h3>
-      <p class="result-score"><span id="quizScore">0</span> / 30</p>
-      <p class="result-text" id="quizResultText"></p>
-      <button class="btn btn-primary" id="quizRestart">Testi Yeniden Başlat</button>
-    </div>
-  </div>
-</section>
-
-<!-- DUYGUSAL TAKİP -->
-<section class="section" id="takip">
-  <div class="container">
-    <p class="eyebrow">05 — Duygusal Takip</p>
-    <h2>Duygusal takip günlüğün</h2>
-    <p class="section-intro">
-      Şiddet ortamında yaşayan kişilerde duygular giderek körelebilir. Günlük ruh hali kaydı,
-      bu körelmeyi <strong>veriyle</strong> fark etmeni sağlar. Verilerin yalnızca bu tarayıcıda saklanır,
-      hiçbir yere gönderilmez.
-    </p>
-    <div class="tracker-grid">
-      <form class="tracker-form" id="trackerForm">
-        <label>Gününü nasıl özetlersin?
-          <div class="mood-picker" id="moodPicker">
-            <button type="button" data-mood="1">😞</button>
-            <button type="button" data-mood="2">😟</button>
-            <button type="button" data-mood="3">😐</button>
-            <button type="button" data-mood="4">🙂</button>
-            <button type="button" data-mood="5">😄</button>
-          </div>
-        </label>
-        <label>Neler hissediyorsun?
-          <div class="tag-picker" id="tagPicker"></div>
-        </label>
-        <label>Kısa bir not (isteğe bağlı)
-          <textarea id="trackerNote" rows="3" placeholder="Bugün ne oldu?"></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary">Kaydet</button>
-      </form>
-      <div class="tracker-log">
-        <h3>Kayıtların <span class="log-count" id="logCount"></span></h3>
-        <div class="log-list" id="logList"></div>
-        <div class="log-stats" id="logStats"></div>
-        <button class="btn btn-danger btn-sm hidden" id="logClear">Tümünü Sil</button>
+    <div class="help-box">
+      <div class="section-header" style="margin-bottom:20px;">
+        <div>
+          <span class="eyebrow">03 — Yalnız Değilsin</span>
+          <h2 style="margin-top:10px;">Acil durum ve <em>ilk destek</em> hatları</h2>
+        </div>
+        <a href="pages/haklar-ve-destek.html" class="btn btn-terra">
+          6284 Hakları &amp; Güvenlik Planı <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <p style="color:var(--ink-soft);max-width:700px;">Şiddet fiziksel boyuta taşınmadan önce de koruma tedbiri ve ücretsiz psikososyal destek alma hakkına sahipsin.</p>
+      <div class="hotline-grid">
+        <div class="hotline-item">
+          <span class="card-badge badge-terra">7/24 Acil</span><br>
+          <a href="tel:112" class="hotline-num">112</a>
+          <p><strong>Acil Çağrı Merkezi</strong> — Polis, Jandarma ve Sağlık acil müdahale.</p>
+        </div>
+        <div class="hotline-item">
+          <span class="card-badge">7/24 Ücretsiz</span><br>
+          <a href="tel:183" class="hotline-num">Alo 183</a>
+          <p><strong>Sosyal Destek Hattı</strong> — Aile, Kadın, Çocuk danışma ve ŞÖNİM yönlendirmesi.</p>
+        </div>
+        <div class="hotline-item">
+          <span class="card-badge badge-terra">7/24 Acil</span><br>
+          <a href="tel:02126569696" class="hotline-num">0212 656 96 96</a>
+          <p><strong>TKDF Acil Yardım</strong> — Alternatif hat: 0549 656 96 96.</p>
+        </div>
+        <div class="hotline-item">
+          <span class="card-badge badge-info">Mobil</span><br>
+          <span class="hotline-num">KADES</span>
+          <p><strong>Kadın Destek Uygulaması</strong> — Tek dokunuşla konum paylaşarak kolluk desteği.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- KAYNAKLAR -->
-<section class="section section-alt" id="kaynaklar">
-  <div class="container">
-    <p class="eyebrow">06 — Eylem</p>
-    <h2>Ne yapmalı?</h2>
-    <div class="steps">
-      <div class="step"><span class="step-num">1</span><h3>Güvenliği sağla</h3><p>Acil tehlike varsa 112'yi ara. Şiddet fiziksel boyuta taşmadan önce bile tehlikelidir — ciddiye al.</p></div>
-      <div class="step"><span class="step-num">2</span><h3>Kanıtları ve kayıtları sakla</h3><p>Mesajları, duygusal takip günlüğünü, tarihleri sakla. Bunlar hem senin gerçeklik çapana hem de başvuruda delildir.</p></div>
-      <div class="step"><span class="step-num">3</span><h3>Güvendiğin birine anlat</h3><p>İzolasyon şiddetin en sadık müttefikidir. Anlatmak, gerçeklik dışına çıkmaktır.</p></div>
-      <div class="step"><span class="step-num">4</span><h3>Profesyonel destek al</h3><p>Psikolog, kadın sığınma evleri, Alo 183 Sosyal Destek Hattı — yalnız değilsin.</p></div>
+</main>
+
+<div class="floating-safety no-print">
+  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+</div>
+
+<div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
     </div>
-    <div class="help-box">
-      <h3>📞 Yardım Hatları</h3>
-      <ul>
-        <li><strong>112</strong> — Acil Durum</li>
-        <li><strong>183</strong> — Aile, Kadın ve Çocuk Danışma Hattı</li>
-        <li><strong>157</strong> — Kadın ve Çocuk Danışma Merkezi</li>
-        <li><strong>KADES</strong> — Kadın Destek Uygulaması (mobil)</li>
-      </ul>
-      <p class="help-note">Bu site bilgilendirme amaçlıdır; profesyonel psikolojik desteğin yerini tutmaz.</p>
+    <div class="prose">
+      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
+      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+    </div>
+    <div class="flex-wrap mt-2">
+      <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
     </div>
   </div>
-</section>
+</div>
 
 <footer class="footer">
   <div class="container">
-    <p>🧠 Şiddetin Farkında Ol — Toplumsal farkındalık için geliştirilmiştir. İçerik paylaşılabilir; kaynak göstermek yeterlidir.</p>
+    <div class="footer-grid">
+      <div>
+        <h4>Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="pages/farkindalik.html">Farkındalık &amp; Bilim</a></li>
+          <li><a href="pages/araclar.html">Test &amp; İnteraktif Araçlar</a></li>
+          <li><a href="pages/gunluk.html">Duygusal Takip Günlüğü</a></li>
+          <li><a href="pages/haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Acil Destek</h4>
+        <ul>
+          <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
+          <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
+          <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
+          <li><a href="pages/haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
+      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+    </div>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>

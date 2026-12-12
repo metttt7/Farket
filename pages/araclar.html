@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="4 boyutlu psikolojik şiddet öz-değerlendirme testi, 16 kırmızı bayrak tarayıcısı, senaryo simülatörü ve 4-7-8 nefes egzersizi.">
+  <title>Test & İnteraktif Araçlar — Şiddetin Farkında Ol</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Ana içeriğe geç</a>
+
+<div class="navbar-wrap">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>Şiddetin Farkında Ol</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="farkindalik.html">Farkındalık & Bilim</a>
+        <a href="araclar.html" class="active" aria-current="page">Test & Araçlar</a>
+        <a href="gunluk.html">Duygusal Günlük</a>
+        <a href="haklar-ve-destek.html">Haklar & Destek</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
+        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
+          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-card">
+      <span class="eyebrow">İnteraktif Farkındalık Merkezi</span>
+      <h1>Kendini <span class="highlight-terra">değerlendir</span>, <em>deseni gör</em>.</h1>
+      <p>
+        Buradaki araçlar klinik bir tanı koymaz; ilişki veya çevre dinamiklerini dört bilimsel boyutta görmene,
+        manipülasyon kalıplarını ayırt etmene ve yoğun kaygı anlarında nefesinle şu ana dönmene yardımcı olur. Yanıtların gizli kalır.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:34px;">
+  <div class="container">
+    <div class="tabs" role="tablist" aria-label="Farkındalık Araçları">
+      <button type="button" class="tab-btn active" role="tab" data-tab="test" aria-selected="true">4 Boyutlu Öz-Değerlendirme</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="bayraklar" aria-selected="false">16 Kırmızı Bayrak</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="senaryo" aria-selected="false">Sağlıklı mı, Şiddet mi?</button>
+      <button type="button" class="tab-btn" role="tab" data-tab="nefes" aria-selected="false">Nefes &amp; Topraklanma</button>
+    </div>
+
+    <!-- SEKME 1: 4 BOYUTLU TEST -->
+    <div class="tab-panel active" id="panel-test" role="tabpanel">
+      <div class="callout callout-info" style="margin-top:0;margin-bottom:26px;">
+        <h4>Bilimsel Altyapı: 4 Boyutlu Psikolojik Şiddet Profili</h4>
+        <p>Bu 16 soruluk değerlendirme, Sackett &amp; Saunders (1999) <em>Profile of Psychological Abuse</em> ölçeğindeki dört temel boyut (Kıskanç Kontrol, Görmezden Gelme/İhmal, Özelliklerle Alay, Yıkıcı Eleştiri &amp; Korku) ve Orbay (2022) derlemesindeki Türkiye göstergeleri esas alınarak eğitim amaçlı uyarlanmıştır.</p>
+      </div>
+
+      <div class="quiz-box" id="quizBox">
+        <div class="node-progress" id="quizNodes" aria-hidden="true"></div>
+        <div class="quiz-meta">
+          <span id="quizCounter">Soru 1 / 16</span>
+          <span class="card-badge badge-terra" id="quizDimBadge">Boyut</span>
+        </div>
+        <h3 class="quiz-question" id="quizQuestion"></h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-nav">
+          <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="quizPrev">← Önceki Soru</button>
+          <span style="font-size:.8rem;color:var(--muted)">Tüm cevaplar yalnızca bu ekranda hesaplanır</span>
+        </div>
+      </div>
+
+      <div class="quiz-result hidden" id="quizResult">
+        <span class="eyebrow">Öz-Değerlendirme Profilin</span>
+        <h3 style="margin-top:12px" id="quizLevelTitle">Sonucun</h3>
+        <p class="result-score"><span id="quizScore">0</span> / 64</p>
+        <p class="result-text" id="quizResultText"></p>
+
+        <h4 style="margin-top:18px;text-align:left">4 Alt Boyut Dökümü</h4>
+        <div class="subscale-grid" id="subscaleGrid"></div>
+
+        <div class="callout mt-2" id="quizInsightBox" style="text-align:left"></div>
+
+        <div class="flex-wrap mt-2" style="justify-content:center">
+          <button type="button" class="btn btn-primary" id="quizRestart">Testi Yeniden Başlat <span class="btn-arrow">↺</span></button>
+          <a href="gunluk.html" class="btn btn-ghost btn-plain">Duygusal Günlükte Takip Et</a>
+          <a href="haklar-ve-destek.html" class="btn btn-terra">Haklar &amp; Destek <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEKME 2: KIRMIZI BAYRAKLAR -->
+    <div class="tab-panel" id="panel-bayraklar" role="tabpanel">
+      <p class="section-intro" style="margin-bottom:24px;">
+        Aşağıdaki 16 ifadeden sana tanıdık gelenleri işaretle. Amaç kimseyi etiketlemek değil, gündelik hayatta normalleştirilen <strong>tekrarlayan deseni</strong> görünür kılmaktır.
+      </p>
+      <div class="flags-layout">
+        <div id="flagsList"></div>
+        <aside class="flags-summary" id="flagsSummary">
+          <h3>İşaretlediklerin</h3>
+          <p class="summary-count"><span id="flagCount">0</span> / 16</p>
+          <div class="summary-bar"><div class="summary-fill" id="flagFill"></div></div>
+          <p class="summary-msg" id="flagMsg">Henüz işaretleme yapmadın.</p>
+          <div id="flagCategoryBreakdown" style="text-align:left;font-size:.82rem;color:var(--ink-soft);margin-bottom:14px"></div>
+          <button type="button" class="btn btn-ghost btn-sm btn-plain" id="flagReset">Seçimleri Sıfırla</button>
+        </aside>
+      </div>
+    </div>
+
+    <!-- SEKME 3: SENARYO SİMÜLATÖRÜ -->
+    <div class="tab-panel" id="panel-senaryo" role="tabpanel">
+      <p class="section-intro" style="margin-bottom:24px;">
+        Psikolojik şiddet çoğu zaman kibar, şakacı veya "ilgili" görünen cümlelerin içine gizlenir. Aşağıdaki 8 günlük senaryoyu oku ve hangisi olduğunu değerlendir.
+      </p>
+      <div class="scenario-box" id="scenarioBox">
+        <div class="node-progress" id="scenarioNodes" aria-hidden="true"></div>
+        <div class="quiz-meta">
+          <span id="scenarioCounter">Senaryo 1 / 8</span>
+          <span id="scenarioScoreBadge" class="card-badge" style="margin:0">Doğru: 0</span>
+        </div>
+        <h3 id="scenarioTitle"></h3>
+        <div class="scenario-bubble" id="scenarioQuote"></div>
+        <div class="quiz-options" id="scenarioOptions"></div>
+        <div class="scenario-feedback hidden" id="scenarioFeedback"></div>
+        <div class="mt-2 flex-wrap" style="justify-content:flex-end">
+          <button type="button" class="btn btn-primary btn-sm hidden" id="scenarioNext">Sonraki Senaryo <span class="btn-arrow">→</span></button>
+          <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="scenarioRestart">Baştan Başlat</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEKME 4: NEFES & TOPRAKLANMA -->
+    <div class="tab-panel" id="panel-nefes" role="tabpanel">
+      <p class="section-intro" style="margin-bottom:24px;">
+        Tartışma, tehdit veya gaslighting sonrası bedenin yoğun stres tepkisi verebilir ve zihnin bulanıklaşabilir. Aşağıdaki iki araç sinir sistemini dengelemene yardımcı olur.
+      </p>
+      <div class="grid-2">
+        <div class="breath-card">
+          <span class="card-badge">Sinir Sistemi Dengeleme</span>
+          <h3 class="mt-1">4-7-8 Nefes Egzersizi</h3>
+          <p style="color:var(--ink-soft);font-size:.88rem;margin-top:6px">4 saniye burundan al · 7 saniye tut · 8 saniye yavaşça ver.</p>
+          <div class="breath-circle-wrap">
+            <div class="breath-circle" id="breathCircle">Hazır</div>
+          </div>
+          <p id="breathInstruction" style="font-weight:600;min-height:28px;color:var(--moss-deep)">Başlamak için butona tıkla</p>
+          <div class="flex-wrap mt-2" style="justify-content:center">
+            <button type="button" class="btn btn-primary btn-sm" id="breathStart">Başlat <span class="btn-arrow">→</span></button>
+            <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="breathStop">Durdur</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <span class="card-badge badge-ok">Şu Ana Dönüş</span>
+          <h3 class="mt-1">5-4-3-2-1 Duyusal Topraklanma</h3>
+          <p class="mt-1" style="color:var(--ink-soft);font-size:.89rem;margin-bottom:16px">Zihnin "acaba ben mi abartıyorum?" diye dönüp durduğunda her adımı tamamlayıp üzerine tıkla:</p>
+          <div class="grounding-list" id="groundingList"></div>
+          <div class="callout mt-2">
+            <h4>Gerçeklik Çapası</h4>
+            <p>"Duygularım gerçektir. Huzursuz hissetmek için izin almama gerek yok. Saygı, her ilişkide temel haktır; kazanılması gereken bir ödül değildir."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<div class="floating-safety no-print">
+  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+</div>
+
+<div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
+    </div>
+    <div class="prose">
+      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
+      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+    </div>
+    <div class="flex-wrap mt-2">
+      <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="farkindalik.html">Farkındalık &amp; Bilim</a></li>
+          <li><a href="araclar.html">Test &amp; İnteraktif Araçlar</a></li>
+          <li><a href="gunluk.html">Duygusal Takip Günlüğü</a></li>
+          <li><a href="haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Acil Destek</h4>
+        <ul>
+          <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
+          <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
+          <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
+          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
+      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/common.js"></script>
+<script src="../js/araclar.js"></script>
+</body>
+</html>

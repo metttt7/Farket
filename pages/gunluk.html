@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tamamen yerel çalışan, gizli duygusal takip ve olay günlüğü. SVG ruh hali eğrisi, PIN kilidi ve JSON/CSV dışa aktarım.">
+  <title>Duygusal Takip Günlüğü — Şiddetin Farkında Ol</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Ana içeriğe geç</a>
+
+<div class="navbar-wrap">
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>Şiddetin Farkında Ol</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="../index.html">Ana Sayfa</a>
+        <a href="farkindalik.html">Farkındalık & Bilim</a>
+        <a href="araclar.html">Test & Araçlar</a>
+        <a href="gunluk.html" class="active" aria-current="page">Duygusal Günlük</a>
+        <a href="haklar-ve-destek.html">Haklar & Destek</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
+        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
+          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-card">
+      <span class="eyebrow">Tamamen Yerel &amp; Gizli Kayıt Alanı</span>
+      <h1>Duygusal takip ve <span class="highlight-terra">olay günlüğü</span>.</h1>
+      <p>
+        Uzun süreli psikolojik şiddet ortamında duygular körelebilir ve gaslighting nedeniyle olayları hatırlamak zorlaşabilir.
+        Tarihli kayıt tutmak hem senin <strong>gerçeklik çapan</strong> hem de gerektiğinde kronolojik bir başvuru notudur.
+        Tüm veriler yalnızca bu tarayıcıda saklanır.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:34px;">
+  <div class="container">
+
+    <div class="callout callout-info no-print" style="margin-top:0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <h4>🔐 Yerel Gizlilik Kilidi</h4>
+        <p id="pinStatusText">İstersen günlüğünü bu tarayıcıda 4 haneli bir kodla gizleyebilirsin.</p>
+      </div>
+      <div class="flex-wrap">
+        <button type="button" class="btn btn-ghost btn-sm btn-plain" id="pinSetupBtn">PIN Ayarla</button>
+        <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="pinLockNowBtn">Şimdi Kilitle</button>
+        <button type="button" class="btn btn-danger btn-sm hidden" id="pinRemoveBtn">PIN Kaldır</button>
+      </div>
+    </div>
+
+    <div class="card hidden" id="pinLockScreen" style="max-width:420px;margin:40px auto;text-align:center;">
+      <h3>🔒 Günlük Kilitli</h3>
+      <p class="mt-1" style="color:var(--ink-soft)">Kayıtlarını görüntülemek için 4 haneli yerel PIN kodunu gir.</p>
+      <div class="form-group mt-2">
+        <input type="password" inputmode="numeric" maxlength="4" class="input" id="pinUnlockInput" placeholder="••••" style="text-align:center;font-size:1.4rem;letter-spacing:.4em">
+      </div>
+      <div class="flex-wrap" style="justify-content:center">
+        <button type="button" class="btn btn-primary btn-sm btn-plain" id="pinUnlockBtn">Kilidi Aç</button>
+        <button type="button" class="btn btn-ghost btn-sm btn-plain" id="pinForgotBtn">PIN'i Unuttum (Sıfırla)</button>
+      </div>
+    </div>
+
+    <div id="journalMain">
+      <div class="tracker-grid">
+        <form class="tracker-form no-print" id="trackerForm">
+          <h3>Yeni Kayıt Ekle</h3>
+          <div class="form-group mt-2">
+            <label for="trackerDate">Tarih ve Saat</label>
+            <input type="datetime-local" id="trackerDate" class="input" required>
+          </div>
+          <div class="form-group">
+            <label>Ruh halin (1–5)</label>
+            <div class="mood-picker" id="moodPicker">
+              <button type="button" data-mood="1" title="Çok kötü">😞</button>
+              <button type="button" data-mood="2" title="Kötü / Gergin">😟</button>
+              <button type="button" data-mood="3" title="Nötr / Uyuşuk">😐</button>
+              <button type="button" data-mood="4" title="İyi">🙂</button>
+              <button type="button" data-mood="5" title="Çok iyi / Huzurlu">😄</button>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="trackerCategory">Olay Türü (isteğe bağlı)</label>
+            <select id="trackerCategory" class="input">
+              <option value="">Seçiniz (isteğe bağlı)</option>
+              <option value="Sakin / Olumlu Gün">Sakin / Olumlu Gün</option>
+              <option value="Gaslighting / İnkar">Gaslighting / Gerçeklik İnkarı</option>
+              <option value="Kontrol / Kıskançlık">Kontrol / Kıskançlık / Konum Baskısı</option>
+              <option value="Hakaret / Alay">Hakaret / Özelliklerle Alay</option>
+              <option value="Görmezden Gelme / Sessizlik">Görmezden Gelme / Sessizlikle Cezalandırma</option>
+              <option value="İzolasyon">İzolasyon / Görüşme Engeli</option>
+              <option value="Tehdit / Gözdağı">Tehdit / Gözdağı / Şantaj</option>
+              <option value="Dijital Şiddet / Takip">Dijital Şiddet / Israrlı Takip</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Neler hissediyorsun?</label>
+            <div class="tag-picker" id="tagPicker"></div>
+          </div>
+          <div class="form-group">
+            <label for="trackerNote">Ne oldu? (Somut sözler, tanık veya kanıt notu)</label>
+            <textarea id="trackerNote" rows="4" placeholder="Olayı tarih ve somut detaylarla kaydet..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%">Kaydı Güvenle Ekle <span class="btn-arrow">→</span></button>
+        </form>
+
+        <div style="display:flex;flex-direction:column;gap:22px;">
+          <div class="chart-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+              <h3>Ruh Hali Eğrisi (Son 14 Kayıt)</h3>
+              <span style="font-size:.78rem;color:var(--muted)">1 = Çok Kötü · 5 = Çok İyi</span>
+            </div>
+            <svg id="moodChart" class="chart-svg" viewBox="0 0 600 195" role="img" aria-label="Ruh hali trend grafiği"></svg>
+            <div class="log-stats mt-2" id="logStats">Henüz kayıt yok.</div>
+            <div id="patternAlert" class="hidden"></div>
+          </div>
+
+          <div class="tracker-log">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+              <h3>Kayıtların <span style="font-family:var(--font-sans);font-size:.82rem;color:var(--muted);font-weight:500" id="logCount">(0 kayıt)</span></h3>
+              <div class="flex-wrap no-print">
+                <button type="button" class="btn btn-ghost btn-sm btn-plain" id="exportJsonBtn">JSON Yedek</button>
+                <button type="button" class="btn btn-ghost btn-sm btn-plain" id="exportCsvBtn">CSV İndir</button>
+                <button type="button" class="btn btn-ghost btn-sm btn-plain" id="printReportBtn">Yazdır / PDF</button>
+                <label class="btn btn-ghost btn-sm btn-plain" style="cursor:pointer;">
+                  Yedek Yükle
+                  <input type="file" id="importJsonInput" accept="application/json" class="hidden">
+                </label>
+              </div>
+            </div>
+
+            <div class="log-list" id="logList"></div>
+
+            <div class="no-print mt-1">
+              <button type="button" class="btn btn-danger btn-sm hidden" id="logClear">Tüm Kayıtları Sil</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<div class="floating-safety no-print">
+  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+</div>
+
+<div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
+    </div>
+    <div class="prose">
+      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
+      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+    </div>
+    <div class="flex-wrap mt-2">
+      <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+      </div>
+      <div>
+        <h4>Menü</h4>
+        <ul>
+          <li><a href="../index.html">Ana Sayfa</a></li>
+          <li><a href="farkindalik.html">Farkındalık &amp; Bilim</a></li>
+          <li><a href="araclar.html">Test &amp; İnteraktif Araçlar</a></li>
+          <li><a href="gunluk.html">Duygusal Takip Günlüğü</a></li>
+          <li><a href="haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Acil Destek</h4>
+        <ul>
+          <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
+          <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
+          <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
+          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
+      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/common.js"></script>
+<script src="../js/gunluk.js"></script>
+</body>
+</html>
