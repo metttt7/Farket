@@ -1,24 +1,20 @@
-/* =====================================================
-   js/haklar.js — Kişisel & Dijital Güvenlik Planı (Yerel)
-   ===================================================== */
-
 const CHECKS_KEY = "sfo_safety_checks";
 const PLAN_KEY = "sfo_safety_plan";
 
 const digitalItems = [
   "Telefon, e-posta ve sosyal medya şifrelerimi yeniledim ve iki adımlı doğrulamayı (2FA) açtım.",
   "Cihazımda 'Konum Paylaşımı' (Google, Apple Bul, WhatsApp canlı konum) ayarlarını kontrol edip kapattım.",
-  "Ortak kullanılan bilgisayar, tablet veya bulut (iCloud/Google Drive) hesaplarından çıkış yaptım.",
+  "Ortak kullanılan bilgisayar, tablet veya bulut (iCloud veya Google Drive) hesaplarından çıkış yaptım.",
   "Tehdit, hakaret ve ısrarlı takip mesajlarının tarih-saat görünür ekran görüntülerini güvenli bir yerde yedekledim.",
   "Güvenlik araştırmalarımı mümkünse gizli sekmede (Incognito) yapıyorum."
 ];
 
 const emergencyItems = [
-  "Kimlik, pasaport, varsa çocukların belgeleri, banka kartı ve önemli evrakların fotokopisi/dijital yedeği güvende.",
+  "Kimlik, pasaport, varsa çocukların belgeleri, banka kartı ve önemli evrakların fotokopisi veya dijital yedeği güvende.",
   "Acil durum için ulaşabileceğim bir miktar nakit ve yedek anahtarı güvenli bir yerde veya yakınımda tutuyorum.",
   "Düzenli kullandığım ilaçlar ve temel ihtiyaçlar kolay ulaşılabilir durumda.",
   "Güvendiğim bir kişiyle acil durum 'kod kelimesi' ve buluşma noktası belirledim.",
-  "KADES uygulamasını telefonuma kurdum ve 112 / Alo 183 numaralarını biliyorum."
+  "KADES uygulamasını telefonuma kurdum ve 112 ile Alo 183 numaralarını biliyorum."
 ];
 
 function loadChecks() {
@@ -67,7 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
     fields.forEach(function (id) { data[id] = document.getElementById(id).value.trim(); });
     localStorage.setItem(PLAN_KEY, JSON.stringify(data));
     const msg = document.getElementById("spSavedMsg");
-    msg.textContent = "✓ Güvenlik planın yalnızca bu tarayıcıya kaydedildi.";
+    msg.textContent = "Güvenlik planın yalnızca bu tarayıcıya kaydedildi.";
     setTimeout(() => { msg.textContent = ""; }, 4000);
   });
 

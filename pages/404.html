@@ -3,35 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aradığınız sayfa bulunamadı — Şiddetin Farkında Ol.">
-  <title>Sayfa Bulunamadı — Şiddetin Farkında Ol</title>
+  <meta name="description" content="Aradığınız sayfa bulunamadı — Fark Et Projesi.">
+  <title>Sayfa Bulunamadı — Fark Et | Şiddetin Farkında Ol</title>
   <link rel="stylesheet" href="../css/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-215XZQ9EXJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-215XZQ9EXJ");
+  </script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ana içeriğe geç</a>
 
-<div class="navbar-wrap">
+<div class="top-bar no-print">
+  <div class="top-bar-inner">
+    <span class="top-bar-project">
+      <span class="top-bar-dot" aria-hidden="true"></span>
+      <strong>Fark Et Projesi</strong>
+      <span class="top-bar-desc">— Psikolojik Şiddet Farkındalık Platformu</span>
+    </span>
+    <div class="top-bar-right">
+      <span class="visitor-pill" aria-live="polite" title="Siteye giren toplam ziyaretçi sayısı">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        <span><span class="visitor-label-long">Toplam </span>Ziyaretçi: <strong data-visitor-count>—</strong></span>
+      </span>
+      <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer" class="ig-pill" aria-label="Fark Et Akdeniz Instagram hesabı">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>@farketakdeniz</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="navbar-wrap no-print">
   <header class="navbar">
     <div class="nav-inner">
       <a href="../index.html" class="logo">
-        <span class="logo-mark" aria-hidden="true">✦</span>
-        <span>Şiddetin Farkında Ol</span>
+        <span class="logo-mark" aria-hidden="true">FE</span>
+        <span class="logo-text">
+          <span class="logo-title">Fark Et</span>
+          <span class="logo-sub">Şiddetin Farkında Ol</span>
+        </span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Ana menü">
         <a href="../index.html">Ana Sayfa</a>
-        <a href="farkindalik.html">Farkındalık & Bilim</a>
-        <a href="araclar.html">Test & Araçlar</a>
-        <a href="gunluk.html">Duygusal Günlük</a>
-        <a href="haklar-ve-destek.html">Haklar & Destek</a>
+        <a href="farkindalik.html">Farkındalık</a>
+        <div class="nav-dropdown" id="toolsDropdown">
+          <button type="button" class="nav-dropdown-trigger" id="toolsDropdownBtn" aria-expanded="false" aria-haspopup="true">
+            <span>Testler ve Araçlar</span>
+            <svg class="icon-svg" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="araclar.html">Tüm Araçlar Merkezi<span>4 aracın genel görünümü</span></a>
+            <a href="oz-degerlendirme.html">4 Boyutlu Öz-Değerlendirme<span>16 soruluk bilimsel profil</span></a>
+            <a href="kirmizi-bayraklar.html">16 Kırmızı Bayrak<span>Tekrarlayan desen tarayıcısı</span></a>
+            <a href="senaryo-simulatoru.html">Senaryo Simülatörü<span>Sağlıklı mı, şiddet mi?</span></a>
+            <a href="nefes-ve-topraklanma.html">Nefes ve Topraklanma<span>4-7-8 nefes ve 5-4-3-2-1</span></a>
+          </div>
+        </div>
+        <a href="gunluk.html">Günlük</a>
+        <a href="haklar-ve-destek.html">Haklar ve Destek</a>
+        <a href="kaynakca.html">Kaynakça</a>
+        <div class="mobile-ig-row">
+          <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            <span>Instagram: @farketakdeniz</span>
+          </a>
+        </div>
       </nav>
 
       <div class="nav-controls">
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
-        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
-          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+        <button type="button" class="btn-exit" data-quick-exit title="Hızlı çıkış (veya 2 kez ESC)">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span class="exit-long">Hızlı</span><span>Çıkış</span>
+          <span class="exit-hint">(2xESC)</span>
         </button>
-        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç veya kapat" aria-expanded="false"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></button>
       </div>
     </div>
   </header>
@@ -42,20 +93,13 @@
 <section class="calm-404">
   <div class="container" style="max-width:560px;">
     <div class="calm-404-num" aria-hidden="true">404</div>
-    <svg viewBox="0 0 180 78" width="160" height="70" style="margin:-14px auto 12px;display:block" aria-hidden="true">
-      <path d="M26 52 C42 20, 74 20, 92 42 C108 60, 140 58, 154 34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-      <path d="M74 36 C78 18, 94 14, 102 26 C110 14, 126 18, 126 36 C126 50, 110 56, 102 56 C90 56, 74 50, 74 36 Z" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>
-      <circle cx="94" cy="36" r="2" fill="currentColor"/>
-      <circle cx="110" cy="36" r="2" fill="currentColor"/>
-      <path d="M98 42 Q102 45 106 42" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-    </svg>
-    <h1 style="font-size:2rem;margin-bottom:10px;">Aradığın sayfa <em>burada değil</em>.</h1>
+    <h1 style="font-size:2rem;margin:16px 0 10px;">Aradığın sayfa <em>burada değil</em>.</h1>
     <p style="color:var(--ink-soft);margin-bottom:26px;">
       Bağlantı taşınmış olabilir ya da küçük bir yazım hatası vardır. Derin bir nefes al ve güvenle ana sayfaya dön.
     </p>
     <div class="flex-wrap" style="justify-content:center;">
-      <a href="../index.html" class="btn btn-ghost">Ana Sayfaya Dön <span class="btn-arrow">→</span></a>
-      <a href="araclar.html#nefes" class="btn btn-primary">Nefes Egzersizi <span class="btn-arrow">→</span></a>
+      <a href="../index.html" class="btn btn-ghost">Ana Sayfaya Dön <span class="btn-arrow" aria-hidden="true"><svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></a>
+      <a href="nefes-ve-topraklanma.html" class="btn btn-primary">Nefes Egzersizi <span class="btn-arrow" aria-hidden="true"><svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></a>
     </div>
   </div>
 </section>
@@ -63,23 +107,26 @@
 </main>
 
 <div class="floating-safety no-print">
-  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+  <button type="button" class="safety-pill" id="openPrivacyModal">
+    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+    <span>Gizlilik ve Çerezler</span>
+  </button>
 </div>
 
 <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
   <div class="modal-card">
     <div class="modal-head">
-      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
-      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
+      <h3 id="privacyModalTitle">Gizlilik, Çerezler ve Güvenlik</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
     </div>
     <div class="prose">
-      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
-      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
-      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+      <p><strong>Yerel Veri Gizliliği:</strong> Bu platform statik çalışır. Test yanıtların, duygusal günlük kayıtların ve güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Çerez ve Analitik Politikası:</strong> Bu siteyi ziyaret ederek, kullanıcı deneyimini iyileştirmek ve anonim trafik ölçümleri (Google Analytics vb.) yapabilmek amacıyla çerezlerin kullanılmasını kabul etmiş sayılırsın.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki Çıkış butonuna basarak veya klavyede art arda iki kez <strong>ESC</strong> tuşuna basarak sayfadan hızla ayrılabilirsin.</p>
     </div>
     <div class="flex-wrap mt-2">
       <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
-      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Çıkış Yap</button>
     </div>
   </div>
 </div>
@@ -88,17 +135,31 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <h4>Şiddetin Farkında Ol</h4>
-        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+        <h4>Fark Et — Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, ücretsiz ve gizlilik odaklı toplumsal farkındalık projesi. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+        <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer" class="footer-ig">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>@farketakdeniz</span>
+        </a>
       </div>
       <div>
-        <h4>Menü</h4>
+        <h4>Platform</h4>
         <ul>
           <li><a href="../index.html">Ana Sayfa</a></li>
-          <li><a href="farkindalik.html">Farkındalık &amp; Bilim</a></li>
-          <li><a href="araclar.html">Test &amp; İnteraktif Araçlar</a></li>
-          <li><a href="gunluk.html">Duygusal Takip Günlüğü</a></li>
-          <li><a href="haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+          <li><a href="farkindalik.html">Farkındalık ve Bilim</a></li>
+          <li><a href="gunluk.html">Duygusal Günlük</a></li>
+          <li><a href="haklar-ve-destek.html">Yasal Haklar ve Destek</a></li>
+          <li><a href="kaynakca.html">Kaynakça</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Testler ve Araçlar</h4>
+        <ul>
+          <li><a href="araclar.html">Tüm Araçlar Merkezi</a></li>
+          <li><a href="oz-degerlendirme.html">4 Boyutlu Öz-Değerlendirme</a></li>
+          <li><a href="kirmizi-bayraklar.html">16 Kırmızı Bayrak</a></li>
+          <li><a href="senaryo-simulatoru.html">Senaryo Simülatörü</a></li>
+          <li><a href="nefes-ve-topraklanma.html">Nefes ve Topraklanma</a></li>
         </ul>
       </div>
       <div>
@@ -107,13 +168,13 @@
           <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
           <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
           <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
-          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
-      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+      <span>Fark Et Projesi · Bu siteyi kullanarak anonim analiz çerezlerinin kullanımını kabul etmiş sayılırsınız.</span>
+      <span>Kaynak gösterilerek paylaşılabilir · Acil çıkış: <strong>2x ESC</strong></span>
     </div>
   </div>
 </footer>

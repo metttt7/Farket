@@ -1,13 +1,8 @@
-/* =====================================================
-   js/gunluk.js — Duygusal Takip, NeuroFlow Eğri Grafiği,
-                  Desen Analizi, JSON/CSV/Print & Yerel PIN
-   ===================================================== */
-
 const STORE_KEY = "duyguTakipKayitlari";
 const PIN_KEY = "sfo_pin";
-const moods = { 1: "😞", 2: "😟", 3: "😐", 4: "🙂", 5: "😄" };
-const moodLabels = { 1: "Çok Kötü", 2: "Kötü/Gergin", 3: "Nötr/Uyuşuk", 4: "İyi", 5: "Çok İyi" };
+const moodLabels = { 1: "Çok Kötü", 2: "Gergin", 3: "Nötr", 4: "İyi", 5: "Huzurlu" };
 const etiketler = ["korku", "kaygı", "kafa karışıklığı", "çaresizlik", "yalnızlık", "öfke", "utanç", "uyuşma", "umut", "huzur"];
+const DELETE_SVG = '<svg class="icon-svg" style="width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>';
 
 let seciliMood = null;
 const seciliEtiketler = new Set();
@@ -54,7 +49,6 @@ function refreshPinUI(locked) {
   }
 }
 
-/* NeuroFlow ilhamlı yumuşak Bezier eğrisi SVG grafiği */
 function renderChart(liste) {
   const svg = document.getElementById("moodChart");
   if (!svg) return;
@@ -96,8 +90,8 @@ function renderChart(liste) {
     const label = d.toLocaleDateString("tr-TR", { day: "2-digit", month: "2-digit" });
     const isLast = i === pts.length - 1;
     return `
-      <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isLast ? 6 : 4.5}" fill="${isLast ? "#ffffff" : "#c9583e"}" stroke="${isLast ? "#22281d" : "#fbfaf6"}" stroke-width="${isLast ? 2.8 : 2}">
-        <title>${label}: ${moodLabels[p.k.mood]} (${p.k.mood}/5)</title>
+      <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${isLast ? 6 : 4.5}" fill="${isLast ? "#ffffff" : "#c5553b"}" stroke="${isLast ? "#22281d" : "#fbfaf6"}" stroke-width="${isLast ? 2.8 : 2}">
+        <title>${label}: ${moodLabels[p.k.mood] || p.k.mood} (${p.k.mood}/5)</title>
       </circle>
       <text x="${p.x.toFixed(1)}" y="${h - 8}" text-anchor="middle" fill="#6c7464" font-size="10">${label}</text>
     `;
@@ -106,13 +100,13 @@ function renderChart(liste) {
   svg.innerHTML = `
     <defs>
       <linearGradient id="terraWaveGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#c9583e" stop-opacity="0.28"/>
-        <stop offset="100%" stop-color="#c9583e" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#c5553b" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#c5553b" stop-opacity="0"/>
       </linearGradient>
     </defs>
     ${gridLines}
     <path d="${areaPath}" fill="url(#terraWaveGrad)"/>
-    <path d="${linePath}" fill="none" stroke="#c9583e" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="${linePath}" fill="none" stroke="#c5553b" stroke-width="2.6" stroke-linecap="round"/>
     ${circles}
   `;
 }
@@ -133,7 +127,7 @@ function renderLog() {
   renderChart(liste);
 
   if (liste.length === 0) {
-    logList.innerHTML = '<p style="color:var(--muted);font-size:.9rem;padding:10px 0">Henüz kayıt yok. İlk girdini bugün ekle — desenler zaman içinde veriyle görünür hale gelir.</p>';
+    logList.innerHTML = '<p style="color:var(--muted);font-size:.9rem;padding:10px 0">Henüz kayıt yok. İlk girdini bugün ekle; desenler zaman içinde veriyle görünür hale gelir.</p>';
     logStats.textContent = "Kayıt eklendikçe ruh hali ortalaması ve en sık tekrarlanan duygular burada hesaplanır.";
     patternAlert.classList.add("hidden");
     return;
@@ -147,24 +141,26 @@ function renderLog() {
     const div = document.createElement("div");
     div.className = "log-entry";
 
+    const m = Number(k.mood) || 3;
+    const moodTag = `<span class="mood-badge mood-${m}">${m}/5 · ${escapeHTML(moodLabels[m] || "")}</span>`;
     const tagsHtml = (k.etiketler || []).map(e => "#" + escapeHTML(e)).join(" ");
-    const catBadge = k.kategori ? `<span class="card-badge badge-terra" style="margin:0 0 0 8px">${escapeHTML(k.kategori)}</span>` : "";
+    const catBadge = k.kategori ? `<span class="card-badge badge-terra" style="margin:0 0 0 6px">${escapeHTML(k.kategori)}</span>` : "";
     const noteHtml = k.not ? `<div class="log-note">${escapeHTML(k.not)}</div>` : "";
 
     div.innerHTML = `
       <div>
-        <div>${moods[k.mood] || "😐"} <strong>${escapeHTML(dateStr)}</strong> · ${escapeHTML(timeStr)} ${catBadge}</div>
+        <div>${moodTag}<strong>${escapeHTML(dateStr)}</strong> · ${escapeHTML(timeStr)} ${catBadge}</div>
         ${tagsHtml ? `<div class="log-tags">${tagsHtml}</div>` : ""}
         ${noteHtml}
       </div>
-      <button type="button" class="log-delete no-print" data-i="${i}" title="Kaydı sil" aria-label="Kaydı sil">✕</button>
+      <button type="button" class="log-delete no-print" data-i="${i}" title="Kaydı sil" aria-label="Kaydı sil">${DELETE_SVG}</button>
     `;
     logList.appendChild(div);
   });
 
   const ort = (liste.reduce((t, k) => t + k.mood, 0) / liste.length).toFixed(1);
   const son7 = liste.filter(k => (Date.now() - new Date(k.tarih)) < 7 * 864e5);
-  const ort7 = son7.length ? (son7.reduce((t, k) => t + k.mood, 0) / son7.length).toFixed(1) : "—";
+  const ort7 = son7.length ? (son7.reduce((t, k) => t + k.mood, 0) / son7.length).toFixed(1) : "-";
 
   const tagFreq = {};
   liste.forEach(k => (k.etiketler || []).forEach(e => { tagFreq[e] = (tagFreq[e] || 0) + 1; }));
@@ -183,7 +179,7 @@ function renderLog() {
     patternAlert.className = "callout callout-danger mt-2";
     patternAlert.innerHTML = `
       <h4>Desen Farkındalığı</h4>
-      <p>Son kayıtlarında düşük ruh hali, korku veya duygusal uyuşma dikkat çekiyor. Yaşadıklarını yalnız taşımak zorunda değilsin — <a href="araclar.html#nefes">nefes egzersiziyle</a> soluklanabilir ya da <a href="haklar-ve-destek.html">ücretsiz destek hatlarına</a> göz atabilirsin.</p>
+      <p>Son kayıtlarında düşük ruh hali, korku veya duygusal uyuşma dikkat çekiyor. Yaşadıklarını yalnız taşımak zorunda değilsin; <a href="nefes-ve-topraklanma.html">nefes egzersiziyle</a> soluklanabilir ya da <a href="haklar-ve-destek.html">ücretsiz destek hatlarına</a> göz atabilirsin.</p>
     `;
   } else {
     patternAlert.classList.add("hidden");
@@ -252,10 +248,11 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   document.getElementById("logList").addEventListener("click", function (e) {
-    if (!e.target.classList.contains("log-delete")) return;
+    const btn = e.target.closest(".log-delete");
+    if (!btn) return;
     const liste = kayitlariYukle();
     liste.sort((a, b) => new Date(b.tarih) - new Date(a.tarih));
-    liste.splice(Number(e.target.dataset.i), 1);
+    liste.splice(Number(btn.dataset.i), 1);
     kayitlariKaydet(liste);
     renderLog();
   });

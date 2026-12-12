@@ -3,35 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="4 boyutlu psikolojik şiddet öz-değerlendirme testi, 16 kırmızı bayrak tarayıcısı, senaryo simülatörü ve 4-7-8 nefes egzersizi.">
-  <title>Test & İnteraktif Araçlar — Şiddetin Farkında Ol</title>
+  <meta name="description" content="Fark Et Projesi interaktif araçlar merkezi: 4 boyutlu test, 16 kırmızı bayrak, senaryo simülatörü ve nefes egzersizi.">
+  <title>Testler ve Araçlar — Fark Et | Şiddetin Farkında Ol</title>
   <link rel="stylesheet" href="../css/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-215XZQ9EXJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-215XZQ9EXJ");
+  </script>
 </head>
 <body>
 <a href="#main" class="skip-link">Ana içeriğe geç</a>
 
-<div class="navbar-wrap">
+<div class="top-bar no-print">
+  <div class="top-bar-inner">
+    <span class="top-bar-project">
+      <span class="top-bar-dot" aria-hidden="true"></span>
+      <strong>Fark Et Projesi</strong>
+      <span class="top-bar-desc">— Psikolojik Şiddet Farkındalık Platformu</span>
+    </span>
+    <div class="top-bar-right">
+      <span class="visitor-pill" aria-live="polite" title="Siteye giren toplam ziyaretçi sayısı">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        <span><span class="visitor-label-long">Toplam </span>Ziyaretçi: <strong data-visitor-count>—</strong></span>
+      </span>
+      <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer" class="ig-pill" aria-label="Fark Et Akdeniz Instagram hesabı">
+        <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>@farketakdeniz</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="navbar-wrap no-print">
   <header class="navbar">
     <div class="nav-inner">
       <a href="../index.html" class="logo">
-        <span class="logo-mark" aria-hidden="true">✦</span>
-        <span>Şiddetin Farkında Ol</span>
+        <span class="logo-mark" aria-hidden="true">FE</span>
+        <span class="logo-text">
+          <span class="logo-title">Fark Et</span>
+          <span class="logo-sub">Şiddetin Farkında Ol</span>
+        </span>
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Ana menü">
         <a href="../index.html">Ana Sayfa</a>
-        <a href="farkindalik.html">Farkındalık & Bilim</a>
-        <a href="araclar.html" class="active" aria-current="page">Test & Araçlar</a>
-        <a href="gunluk.html">Duygusal Günlük</a>
-        <a href="haklar-ve-destek.html">Haklar & Destek</a>
+        <a href="farkindalik.html">Farkındalık</a>
+        <div class="nav-dropdown" id="toolsDropdown">
+          <button type="button" class="nav-dropdown-trigger active" id="toolsDropdownBtn" aria-expanded="false" aria-haspopup="true">
+            <span>Testler ve Araçlar</span>
+            <svg class="icon-svg" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="araclar.html" class="active" aria-current="page">Tüm Araçlar Merkezi<span>4 aracın genel görünümü</span></a>
+            <a href="oz-degerlendirme.html">4 Boyutlu Öz-Değerlendirme<span>16 soruluk bilimsel profil</span></a>
+            <a href="kirmizi-bayraklar.html">16 Kırmızı Bayrak<span>Tekrarlayan desen tarayıcısı</span></a>
+            <a href="senaryo-simulatoru.html">Senaryo Simülatörü<span>Sağlıklı mı, şiddet mi?</span></a>
+            <a href="nefes-ve-topraklanma.html">Nefes ve Topraklanma<span>4-7-8 nefes ve 5-4-3-2-1</span></a>
+          </div>
+        </div>
+        <a href="gunluk.html">Günlük</a>
+        <a href="haklar-ve-destek.html">Haklar ve Destek</a>
+        <a href="kaynakca.html">Kaynakça</a>
+        <div class="mobile-ig-row">
+          <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer">
+            <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            <span>Instagram: @farketakdeniz</span>
+          </a>
+        </div>
       </nav>
 
       <div class="nav-controls">
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir">🌙</button>
-        <button type="button" class="btn-exit" data-quick-exit title="Sayfadan anında ayrıl (veya 2 kez ESC)">
-          ✕ Hızlı Çıkış <span class="exit-hint">(2×ESC)</span>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Temayı değiştir" title="Tema değiştir"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+        <button type="button" class="btn-exit" data-quick-exit title="Hızlı çıkış (veya 2 kez ESC)">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <span class="exit-long">Hızlı</span><span>Çıkış</span>
+          <span class="exit-hint">(2xESC)</span>
         </button>
-        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">☰</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menüyü aç veya kapat" aria-expanded="false"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg></button>
       </div>
     </div>
   </header>
@@ -42,161 +93,81 @@
 <section class="page-hero">
   <div class="container">
     <div class="page-hero-card">
-      <span class="eyebrow">İnteraktif Farkındalık Merkezi</span>
-      <h1>Kendini <span class="highlight-terra">değerlendir</span>, <em>deseni gör</em>.</h1>
+      <span class="eyebrow">İnteraktif Araçlar Merkezi</span>
+      <h1>İhtiyacın olan araca <span class="highlight-terra">doğrudan</span> ulaş.</h1>
       <p>
-        Buradaki araçlar klinik bir tanı koymaz; ilişki veya çevre dinamiklerini dört bilimsel boyutta görmene,
-        manipülasyon kalıplarını ayırt etmene ve yoğun kaygı anlarında nefesinle şu ana dönmene yardımcı olur. Yanıtların gizli kalır.
+        Her değerlendirme ve destek aracı, odaklanmanı kolaylaştırmak için bağımsız bir sayfaya ayrıldı.
+        Hiçbir yanıtın dışarıya gönderilmez; tamamen kendi tarayıcında gizli olarak çalışır.
       </p>
     </div>
   </div>
 </section>
 
-<section class="section" style="padding-top:34px;">
+<section class="section section-tight">
   <div class="container">
-    <div class="tabs" role="tablist" aria-label="Farkındalık Araçları">
-      <button type="button" class="tab-btn active" role="tab" data-tab="test" aria-selected="true">4 Boyutlu Öz-Değerlendirme</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="bayraklar" aria-selected="false">16 Kırmızı Bayrak</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="senaryo" aria-selected="false">Sağlıklı mı, Şiddet mi?</button>
-      <button type="button" class="tab-btn" role="tab" data-tab="nefes" aria-selected="false">Nefes &amp; Topraklanma</button>
+    <div class="grid-2">
+      <a href="oz-degerlendirme.html" class="hub-card">
+        <div>
+          <span class="card-badge badge-terra">01 · Bilimsel Ölçek Uyarlaması</span>
+          <h3 class="mt-1">4 Boyutlu Öz-Değerlendirme Testi</h3>
+          <p>Sackett ve Saunders (1999) ölçeğindeki dört temel boyut (Kıskanç Kontrol, Görmezden Gelme, Özelliklerle Alay, Yıkıcı Eleştiri ve Korku) üzerinden 16 soruda kişisel farkındalık profilini gör.</p>
+        </div>
+        <span class="hub-card-foot">Testi Aç <svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+      </a>
+
+      <a href="kirmizi-bayraklar.html" class="hub-card">
+        <div>
+          <span class="card-badge">02 · Erken Tanı Tarayıcısı</span>
+          <h3 class="mt-1">16 Kırmızı Bayrak Listesi</h3>
+          <p>Kontrol, izolasyon, söylem manipülasyonu ve tehdit kategorilerindeki 16 davranış kalıbını işaretleyerek ilişkideki deseni ve öne çıkan risk alanlarını anında izle.</p>
+        </div>
+        <span class="hub-card-foot">Tarayıcıyı Aç <svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+      </a>
+
+      <a href="senaryo-simulatoru.html" class="hub-card">
+        <div>
+          <span class="card-badge badge-info">03 · Pratik Egzersiz</span>
+          <h3 class="mt-1">Sağlıklı mı, Şiddet mi? Simülatörü</h3>
+          <p>Günlük hayatta kibarlık, kıskançlık veya şaka arkasına saklanan 8 gerçekçi diyalogu değerlendir; her yanıtın ardından bilimsel gerekçesini oku.</p>
+        </div>
+        <span class="hub-card-foot">Simülatörü Başlat <svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+      </a>
+
+      <a href="nefes-ve-topraklanma.html" class="hub-card">
+        <div>
+          <span class="card-badge badge-ok">04 · Anlık Destek</span>
+          <h3 class="mt-1">Nefes ve Topraklanma Alanı</h3>
+          <p>Tartışma, tehdit veya gaslighting sonrası sinir sistemini sakinleştirmek için rehberli 4-7-8 nefes egzersizi ve interaktif 5-4-3-2-1 duyusal topraklanma adımları.</p>
+        </div>
+        <span class="hub-card-foot">Egzersize Git <svg class="icon-svg" style="width:15px;height:15px" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+      </a>
     </div>
-
-    <!-- SEKME 1: 4 BOYUTLU TEST -->
-    <div class="tab-panel active" id="panel-test" role="tabpanel">
-      <div class="callout callout-info" style="margin-top:0;margin-bottom:26px;">
-        <h4>Bilimsel Altyapı: 4 Boyutlu Psikolojik Şiddet Profili</h4>
-        <p>Bu 16 soruluk değerlendirme, Sackett &amp; Saunders (1999) <em>Profile of Psychological Abuse</em> ölçeğindeki dört temel boyut (Kıskanç Kontrol, Görmezden Gelme/İhmal, Özelliklerle Alay, Yıkıcı Eleştiri &amp; Korku) ve Orbay (2022) derlemesindeki Türkiye göstergeleri esas alınarak eğitim amaçlı uyarlanmıştır.</p>
-      </div>
-
-      <div class="quiz-box" id="quizBox">
-        <div class="node-progress" id="quizNodes" aria-hidden="true"></div>
-        <div class="quiz-meta">
-          <span id="quizCounter">Soru 1 / 16</span>
-          <span class="card-badge badge-terra" id="quizDimBadge">Boyut</span>
-        </div>
-        <h3 class="quiz-question" id="quizQuestion"></h3>
-        <div class="quiz-options" id="quizOptions"></div>
-        <div class="quiz-nav">
-          <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="quizPrev">← Önceki Soru</button>
-          <span style="font-size:.8rem;color:var(--muted)">Tüm cevaplar yalnızca bu ekranda hesaplanır</span>
-        </div>
-      </div>
-
-      <div class="quiz-result hidden" id="quizResult">
-        <span class="eyebrow">Öz-Değerlendirme Profilin</span>
-        <h3 style="margin-top:12px" id="quizLevelTitle">Sonucun</h3>
-        <p class="result-score"><span id="quizScore">0</span> / 64</p>
-        <p class="result-text" id="quizResultText"></p>
-
-        <h4 style="margin-top:18px;text-align:left">4 Alt Boyut Dökümü</h4>
-        <div class="subscale-grid" id="subscaleGrid"></div>
-
-        <div class="callout mt-2" id="quizInsightBox" style="text-align:left"></div>
-
-        <div class="flex-wrap mt-2" style="justify-content:center">
-          <button type="button" class="btn btn-primary" id="quizRestart">Testi Yeniden Başlat <span class="btn-arrow">↺</span></button>
-          <a href="gunluk.html" class="btn btn-ghost btn-plain">Duygusal Günlükte Takip Et</a>
-          <a href="haklar-ve-destek.html" class="btn btn-terra">Haklar &amp; Destek <span class="btn-arrow">→</span></a>
-        </div>
-      </div>
-    </div>
-
-    <!-- SEKME 2: KIRMIZI BAYRAKLAR -->
-    <div class="tab-panel" id="panel-bayraklar" role="tabpanel">
-      <p class="section-intro" style="margin-bottom:24px;">
-        Aşağıdaki 16 ifadeden sana tanıdık gelenleri işaretle. Amaç kimseyi etiketlemek değil, gündelik hayatta normalleştirilen <strong>tekrarlayan deseni</strong> görünür kılmaktır.
-      </p>
-      <div class="flags-layout">
-        <div id="flagsList"></div>
-        <aside class="flags-summary" id="flagsSummary">
-          <h3>İşaretlediklerin</h3>
-          <p class="summary-count"><span id="flagCount">0</span> / 16</p>
-          <div class="summary-bar"><div class="summary-fill" id="flagFill"></div></div>
-          <p class="summary-msg" id="flagMsg">Henüz işaretleme yapmadın.</p>
-          <div id="flagCategoryBreakdown" style="text-align:left;font-size:.82rem;color:var(--ink-soft);margin-bottom:14px"></div>
-          <button type="button" class="btn btn-ghost btn-sm btn-plain" id="flagReset">Seçimleri Sıfırla</button>
-        </aside>
-      </div>
-    </div>
-
-    <!-- SEKME 3: SENARYO SİMÜLATÖRÜ -->
-    <div class="tab-panel" id="panel-senaryo" role="tabpanel">
-      <p class="section-intro" style="margin-bottom:24px;">
-        Psikolojik şiddet çoğu zaman kibar, şakacı veya "ilgili" görünen cümlelerin içine gizlenir. Aşağıdaki 8 günlük senaryoyu oku ve hangisi olduğunu değerlendir.
-      </p>
-      <div class="scenario-box" id="scenarioBox">
-        <div class="node-progress" id="scenarioNodes" aria-hidden="true"></div>
-        <div class="quiz-meta">
-          <span id="scenarioCounter">Senaryo 1 / 8</span>
-          <span id="scenarioScoreBadge" class="card-badge" style="margin:0">Doğru: 0</span>
-        </div>
-        <h3 id="scenarioTitle"></h3>
-        <div class="scenario-bubble" id="scenarioQuote"></div>
-        <div class="quiz-options" id="scenarioOptions"></div>
-        <div class="scenario-feedback hidden" id="scenarioFeedback"></div>
-        <div class="mt-2 flex-wrap" style="justify-content:flex-end">
-          <button type="button" class="btn btn-primary btn-sm hidden" id="scenarioNext">Sonraki Senaryo <span class="btn-arrow">→</span></button>
-          <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="scenarioRestart">Baştan Başlat</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- SEKME 4: NEFES & TOPRAKLANMA -->
-    <div class="tab-panel" id="panel-nefes" role="tabpanel">
-      <p class="section-intro" style="margin-bottom:24px;">
-        Tartışma, tehdit veya gaslighting sonrası bedenin yoğun stres tepkisi verebilir ve zihnin bulanıklaşabilir. Aşağıdaki iki araç sinir sistemini dengelemene yardımcı olur.
-      </p>
-      <div class="grid-2">
-        <div class="breath-card">
-          <span class="card-badge">Sinir Sistemi Dengeleme</span>
-          <h3 class="mt-1">4-7-8 Nefes Egzersizi</h3>
-          <p style="color:var(--ink-soft);font-size:.88rem;margin-top:6px">4 saniye burundan al · 7 saniye tut · 8 saniye yavaşça ver.</p>
-          <div class="breath-circle-wrap">
-            <div class="breath-circle" id="breathCircle">Hazır</div>
-          </div>
-          <p id="breathInstruction" style="font-weight:600;min-height:28px;color:var(--moss-deep)">Başlamak için butona tıkla</p>
-          <div class="flex-wrap mt-2" style="justify-content:center">
-            <button type="button" class="btn btn-primary btn-sm" id="breathStart">Başlat <span class="btn-arrow">→</span></button>
-            <button type="button" class="btn btn-ghost btn-sm btn-plain hidden" id="breathStop">Durdur</button>
-          </div>
-        </div>
-
-        <div class="card">
-          <span class="card-badge badge-ok">Şu Ana Dönüş</span>
-          <h3 class="mt-1">5-4-3-2-1 Duyusal Topraklanma</h3>
-          <p class="mt-1" style="color:var(--ink-soft);font-size:.89rem;margin-bottom:16px">Zihnin "acaba ben mi abartıyorum?" diye dönüp durduğunda her adımı tamamlayıp üzerine tıkla:</p>
-          <div class="grounding-list" id="groundingList"></div>
-          <div class="callout mt-2">
-            <h4>Gerçeklik Çapası</h4>
-            <p>"Duygularım gerçektir. Huzursuz hissetmek için izin almama gerek yok. Saygı, her ilişkide temel haktır; kazanılması gereken bir ödül değildir."</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
 </main>
 
 <div class="floating-safety no-print">
-  <button type="button" class="safety-pill" id="openPrivacyModal">🔒 Gizlilik &amp; Güvenlik</button>
+  <button type="button" class="safety-pill" id="openPrivacyModal">
+    <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+    <span>Gizlilik ve Çerezler</span>
+  </button>
 </div>
 
 <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
   <div class="modal-card">
     <div class="modal-head">
-      <h3 id="privacyModalTitle">Gizlilik ve Güvenli Kullanım</h3>
-      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat">✕</button>
+      <h3 id="privacyModalTitle">Gizlilik, Çerezler ve Güvenlik</h3>
+      <button type="button" class="icon-btn" id="closePrivacyModal" aria-label="Kapat"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
     </div>
     <div class="prose">
-      <p>Bu platform tamamen <strong>statik ve yerel</strong> çalışır. Test yanıtların, günlük kayıtların veya güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
-      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki <em>Hızlı Çıkış</em> butonuna basarak veya klavyede art arda <strong>iki kez ESC</strong> tuşuna basarak sayfayı anında tarafsız bir web sayfasıyla değiştirebilirsin.</p>
-      <p><strong>Paylaşılan Cihaz:</strong> Cihazını başkasıyla paylaşıyorsan gizli sekme (Incognito) kullanabilir veya işin bittiğinde aşağıdaki butonla tüm yerel kayıtları tek tıkla silebilirsin.</p>
+      <p><strong>Yerel Veri Gizliliği:</strong> Bu platform statik çalışır. Test yanıtların, duygusal günlük kayıtların ve güvenlik planın hiçbir sunucuya gönderilmez; yalnızca kullandığın tarayıcıda (<code>localStorage</code>) saklanır.</p>
+      <p><strong>Çerez ve Analitik Politikası:</strong> Bu siteyi ziyaret ederek, kullanıcı deneyimini iyileştirmek ve anonim trafik ölçümleri (Google Analytics vb.) yapabilmek amacıyla çerezlerin kullanılmasını kabul etmiş sayılırsın.</p>
+      <p><strong>Hızlı Çıkış:</strong> Üst çubuktaki Çıkış butonuna basarak veya klavyede art arda iki kez <strong>ESC</strong> tuşuna basarak sayfadan hızla ayrılabilirsin.</p>
     </div>
     <div class="flex-wrap mt-2">
       <button type="button" class="btn btn-danger btn-sm" id="wipeAllLocalData">Tüm Yerel Verileri Temizle</button>
-      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Şimdi Hızlı Çıkış Yap</button>
+      <button type="button" class="btn btn-ghost btn-sm btn-plain" data-quick-exit>Çıkış Yap</button>
     </div>
   </div>
 </div>
@@ -205,17 +176,31 @@
   <div class="container">
     <div class="footer-grid">
       <div>
-        <h4>Şiddetin Farkında Ol</h4>
-        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, sakin, ücretsiz ve gizlilik odaklı toplumsal farkındalık platformu. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+        <h4>Fark Et — Şiddetin Farkında Ol</h4>
+        <p>Psikolojik ve duygusal şiddete karşı bilimsel temelli, ücretsiz ve gizlilik odaklı toplumsal farkındalık projesi. İçerikler bilgilendirme amaçlıdır; acil tıbbi, hukuki veya klinik psikolojik desteğin yerini tutmaz.</p>
+        <a href="https://www.instagram.com/farketakdeniz/" target="_blank" rel="noopener noreferrer" class="footer-ig">
+          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>@farketakdeniz</span>
+        </a>
       </div>
       <div>
-        <h4>Menü</h4>
+        <h4>Platform</h4>
         <ul>
           <li><a href="../index.html">Ana Sayfa</a></li>
-          <li><a href="farkindalik.html">Farkındalık &amp; Bilim</a></li>
-          <li><a href="araclar.html">Test &amp; İnteraktif Araçlar</a></li>
-          <li><a href="gunluk.html">Duygusal Takip Günlüğü</a></li>
-          <li><a href="haklar-ve-destek.html">Yasal Haklar &amp; Destek</a></li>
+          <li><a href="farkindalik.html">Farkındalık ve Bilim</a></li>
+          <li><a href="gunluk.html">Duygusal Günlük</a></li>
+          <li><a href="haklar-ve-destek.html">Yasal Haklar ve Destek</a></li>
+          <li><a href="kaynakca.html">Kaynakça</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Testler ve Araçlar</h4>
+        <ul>
+          <li><a href="araclar.html">Tüm Araçlar Merkezi</a></li>
+          <li><a href="oz-degerlendirme.html">4 Boyutlu Öz-Değerlendirme</a></li>
+          <li><a href="kirmizi-bayraklar.html">16 Kırmızı Bayrak</a></li>
+          <li><a href="senaryo-simulatoru.html">Senaryo Simülatörü</a></li>
+          <li><a href="nefes-ve-topraklanma.html">Nefes ve Topraklanma</a></li>
         </ul>
       </div>
       <div>
@@ -224,18 +209,17 @@
           <li><a href="tel:112"><strong>112</strong> — Acil Çağrı Merkezi</a></li>
           <li><a href="tel:183"><strong>Alo 183</strong> — Sosyal Destek Hattı</a></li>
           <li><a href="tel:02126569696"><strong>0212 656 96 96</strong> — TKDF Acil Yardım</a></li>
-          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları →</a></li>
+          <li><a href="haklar-ve-destek.html#hatlar">Tüm Destek Hatları</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>İçerikler kaynak gösterilerek paylaşılabilir · Veriler yalnızca cihazında saklanır.</span>
-      <span>Acil çıkış kısayolu: <strong>2× ESC</strong></span>
+      <span>Fark Et Projesi · Bu siteyi kullanarak anonim analiz çerezlerinin kullanımını kabul etmiş sayılırsınız.</span>
+      <span>Kaynak gösterilerek paylaşılabilir · Acil çıkış: <strong>2x ESC</strong></span>
     </div>
   </div>
 </footer>
 
 <script src="../js/common.js"></script>
-<script src="../js/araclar.js"></script>
 </body>
 </html>

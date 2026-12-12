@@ -1,8 +1,3 @@
-/* =====================================================
-   js/farkindalik.js — Duluth Çarkı, Sözlük,
-                       Basamaklı Terracotta Veriler & Kaynakça
-   ===================================================== */
-
 const wheelData = [
   {
     short: "Duygusal İstismar",
@@ -16,10 +11,10 @@ const wheelData = [
     title: "İzolasyon (Sosyal Koparma)",
     desc: "Kiminle görüşeceğini, nereye gideceğini, ne izleyeceğini denetleme; kıskançlığı gerekçe göstererek aile ve arkadaş bağlarını koparma.",
     bad: "“O arkadaşınla bir daha görüşmeni istemiyorum, seni bana karşı dolduruyor.”",
-    good: "Eşitlik Çarkı (Güven & Destek): Bireysel arkadaşlıklara, aile bağlarına ve özel alana saygı göstermek."
+    good: "Eşitlik Çarkı (Güven ve Destek): Bireysel arkadaşlıklara, aile bağlarına ve özel alana saygı göstermek."
   },
   {
-    short: "İnkar & Suçlama",
+    short: "İnkar ve Suçlama",
     title: "Küçümseme, İnkar ve Suçlama",
     desc: "Şiddeti hafifletme ('abartıyorsun'), yaşandığını inkar etme (gaslighting) veya kendi davranışının suçunu mağdura yükleme.",
     bad: "“Sadece sesimi yükselttim, beni tahrik etmeseydin böyle olmazdı.”",
@@ -33,11 +28,11 @@ const wheelData = [
     good: "Eşitlik Çarkı (Güvenli İletişim): Anlaşmazlıklarda korkutucu beden dili ve tehdit kullanmadan konuşmak."
   },
   {
-    short: "Tehdit & Şantaj",
+    short: "Tehdit ve Şantaj",
     title: "Baskı, Tehdit ve Şantaj",
-    desc: "Terk etmekle, kendine zarar vermekle, özel bilgi/görüntüleri yaymakla veya şikayet ederse daha kötüsünü yapmakla tehdit ederek boyun eğdirme.",
-    bad: "“Ayrılırsan fotoğraflarını ailene atarım / kendime zarar veririm, sorumlusu sensin.”",
-    good: "Eşitlik Çarkı (Müzakere & Adalet): Zorlama veya korkutma olmadan ortak çözümler ve rıza aramak."
+    desc: "Terk etmekle, kendine zarar vermekle, özel bilgi veya görüntüleri yaymakla tehdit ederek boyun eğdirme.",
+    bad: "“Ayrılırsan fotoğraflarını ailene atarım, sorumlusu sen olursun.”",
+    good: "Eşitlik Çarkı (Müzakere ve Adalet): Zorlama veya korkutma olmadan ortak çözümler ve rıza aramak."
   },
   {
     short: "Ekonomik Baskı",
@@ -76,13 +71,13 @@ const glossaryItems = [
     cat: "gerceklik",
     catLabel: "Gerçeklik Çarpıtma",
     says: "“Ben bağırmadım! Asıl sen beni kışkırtıp psikolojimi bozuyorsun, asıl mağdur benim!”",
-    means: "Psikolog Jennifer Freyd'in tanımladığı döngü: İnkar Et (Deny), Saldır (Attack) ve Mağdur ile Fail Rollerını Tersine Çevir.",
+    means: "Psikolog Jennifer Freyd tarafından tanımlanan döngü: İnkar Et (Deny), Saldır (Attack) ve Mağdur ile Fail Rollerını Tersine Çevir.",
     boundary: "Konunun dağılmasına izin verme: 'Şu an yaşanan somut davranış hakkında konuşuyoruz; sorumluluk tersine çevrilemez.'"
   },
   {
     term: "Love Bombing (Aşk Bombardımanı)",
     cat: "kontrol",
-    catLabel: "Kontrol & İzolasyon",
+    catLabel: "Kontrol ve İzolasyon",
     says: "“Hayatımda kimseyi böyle sevmedim, hep birlikte olalım; kimseye ihtiyacımız yok.”",
     means: "İlişkinin başında veya bir şiddet olayının hemen ardından aşırı övgü ve yoğun ilgiyle sınırları ve savunmayı devre dışı bırakma.",
     boundary: "Sağlıklı sevgi sınırlarına saygı duyar ve zamanla olgunlaşır; seni çevrenden koparan aceleci yoğunluğa dikkat et."
@@ -99,8 +94,8 @@ const glossaryItems = [
     term: "Silent Treatment (Sessizlik Cezası)",
     cat: "ceza",
     catLabel: "Duygusal Ceza",
-    says: "Günlerce mesajlara dönmeme, evde tek kelime etmeme — ta ki sen özür dileyip boyun eğene kadar.",
-    means: "Sackett & Saunders (1999) bulgularına göre görmezden gelme, düşük benlik saygısının en güçlü yordayıcısıdır; temel mesajı 'varlığın önemsiz'dir.",
+    says: "Günlerce mesajlara dönmeme, evde tek kelime etmeme; ta ki sen özür dileyip boyun eğene kadar.",
+    means: "Sackett ve Saunders (1999) bulgularına göre görmezden gelme, düşük benlik saygısının en güçlü yordayıcısıdır; temel mesajı 'varlığın önemsiz'dir.",
     boundary: "Suçsuz olduğun bir konuda sessizliği bitirmek için özür dilemek zorunda değilsin."
   },
   {
@@ -114,8 +109,8 @@ const glossaryItems = [
   {
     term: "Triangulation (Üçgenleme)",
     cat: "kontrol",
-    catLabel: "Kontrol & İzolasyon",
-    says: "“Eski sevgilim/arkadaşım hiç böyle sorun çıkarmazdı” veya “Herkes senin zor biri olduğunu söylüyor.”",
+    catLabel: "Kontrol ve İzolasyon",
+    says: "“Eski sevgilim hiç böyle sorun çıkarmazdı” veya “Herkes senin zor biri olduğunu söylüyor.”",
     means: "İlişkiye üçüncü bir kişiyi (gerçek veya hayali kıyaslama) sokarak güvensizlik, kıskançlık ve yetersizlik duygusu üretme.",
     boundary: "Üçüncü kişilerin üzerinden kurulan kıyaslamaları reddet; bu bir kontrol aracıdır."
   },
@@ -123,7 +118,7 @@ const glossaryItems = [
     term: "Moving the Goalposts (Çıta Yükseltme)",
     cat: "gerceklik",
     catLabel: "Gerçeklik Çarpıtma",
-    says: "İstediği şeyi yaptığında bile yeni bir kusur bulma: “Yaptın ama geç yaptın / içten yapmadın.”",
+    says: "İstediği şeyi yaptığında bile yeni bir kusur bulma: “Yaptın ama geç yaptın, içten yapmadın.”",
     means: "Asla yeterince iyi hissetmemeni sağlayarak sürekli onay arayan, savunmada kalan bir konumda tutma.",
     boundary: "Mükemmel olsan bile eleştiri bitmiyorsa sorun senin çaban değil, karşı tarafın kontrol ihtiyacıdır."
   },
@@ -136,7 +131,7 @@ const glossaryItems = [
     boundary: "Uzun süreli baskıya verilen anlık bunalma tepkisi seni şiddet faili yapmaz; olayın tamamına ve öncesine bak."
   },
   {
-    term: "Dijital İzleme & Israrlı Takip",
+    term: "Dijital İzleme ve Israrlı Takip",
     cat: "dijital",
     catLabel: "Dijital Baskı",
     says: "“Son görülmeni aç, şifreni ver, günde 30 kere aradığımda hemen açacaksın.”",
@@ -145,7 +140,6 @@ const glossaryItems = [
   }
 ];
 
-/* Biomass of Life ilhamlı kademeli terracotta ton skalası */
 const turkeyStats = [
   { label: "Boşanmış kadınlarda yaşam boyu psikolojik şiddet (TÜİK, 2024)", pct: 62.1, val: "%62,1", color: "#9c3520" },
   { label: "Partnerinin nerede olduğunu her zaman bilmek istemesi (KSGM, 2015)", pct: 61.2, val: "%61,2", color: "#b2432b" },
@@ -154,41 +148,8 @@ const turkeyStats = [
   { label: "Küfür ve hakaret içeren sözlere maruz kalma (KSGM, 2015)", pct: 37.0, val: "%37,0", color: "#da785a" },
   { label: "Giyilecek kıyafete karışılması (KSGM, 2015)", pct: 33.6, val: "%33,6", color: "#e18b6e" },
   { label: "Türkiye genelinde yaşam boyu psikolojik şiddet (TÜİK, 2024)", pct: 28.2, val: "%28,2", color: "#e79e82" },
-  { label: "Sağlık kuruluşuna giderken izin alma zorunluluğu hissetme (KSGM, 2015)", pct: 23.7, val: "%23,7", color: "#9a9f74" },
-  { label: "15–24 yaş genç kadınlarda son 12 ayda dijital şiddet (TÜİK, 2024)", pct: 7.3, val: "%7,3", color: "#6d7d54" }
-];
-
-const researchPapers = [
-  {
-    title: "Orbay, İ. (2022). Görünmeyene Işık Tutmak: Psikolojik Şiddet",
-    meta: "Toplum ve Sosyal Hizmet, 33(1), 267–290 · DOI: 10.33417/tsh.975139",
-    note: "Türkiye bağlamında psikolojik şiddetin söylem ve eylem boyutlarını, fizyolojik/psikolojik sonuçlarını, 6284 sayılı Kanun'u ve sosyal hizmet uygulamalarını inceleyen kapsamlı derleme."
-  },
-  {
-    title: "Sackett, L. A. & Saunders, D. G. (1999). The Impact of Different Forms of Psychological Abuse on Battered Women",
-    meta: "Violence and Victims, 14(1), 105–117",
-    note: "Psikolojik şiddeti 4 faktöre ayırır (Özelliklerle Alay, Kıskanç Kontrol, Görmezden Gelme, Davranışı Eleştirme). Korkunun %53'ünün psikolojik şiddetle açıklandığını gösterir."
-  },
-  {
-    title: "TÜİK & Aile ve Sosyal Hizmetler Bakanlığı (2025). Türkiye Kadına Yönelik Şiddet Araştırması, 2024",
-    meta: "15–59 yaş grubu 18.275 kadınla ulusal saha araştırması (Yayın: 7 Ekim 2025)",
-    note: "Psikolojik şiddetin %28,2 ile en yaygın şiddet türü olduğunu, genç kadınlarda dijital şiddetin %7,3'e ulaştığını ve %47,7'nin kimseye anlatmadığını belgeler."
-  },
-  {
-    title: "Hacettepe Üniversitesi NEE & KSGM (2015). Türkiye'de Kadına Yönelik Aile İçi Şiddet Araştırması (2014)",
-    meta: "Ulusal kapsamlı aile içi şiddet araştırması",
-    note: "Konum denetimi (%61,2), kıyafete müdahale (%33,6), ihmal (%17,9) ve ŞÖNİM başvurularının %45'inin psikolojik şiddet temelli olduğunu ortaya koyar."
-  },
-  {
-    title: "Follingstad, D. R. vd. (1990). The Role of Emotional Abuse in Physically Abusive Relationships",
-    meta: "Journal of Family Violence, 5(2), 107–120",
-    note: "Fiziksel şiddete uğrayan kadınların %99'unun aynı zamanda psikolojik şiddete maruz kaldığını ve %72'sinin duygusal şiddeti daha yıkıcı bulduğunu saptamıştır."
-  },
-  {
-    title: "Freyd, J. J. (1997). Violations of Power, Adaptive Blindness and Betrayal Trauma Theory (DARVO)",
-    meta: "Feminism & Psychology, 7(1), 22–32",
-    note: "Failin yüzleştirildiğinde inkar etme, saldırma ve mağdur-fail rollerini tersine çevirme mekanizmasını (DARVO) tanımlar."
-  }
+  { label: "Sağlık kuruluşuna giderken izin alma zorunluluğu hissetme (KSGM, 2015)", pct: 23.7, val: "%23,7", color: "#8e9a6b" },
+  { label: "15–24 yaş genç kadınlarda son 12 ayda dijital şiddet (TÜİK, 2024)", pct: 7.3, val: "%7,3", color: "#64764c" }
 ];
 
 function renderWheel() {
@@ -198,7 +159,7 @@ function renderWheel() {
 
   const cx = 200, cy = 200, rOuter = 182, rInner = 64;
   const n = wheelData.length;
-  const colors = ["#4b5a36", "#66774d"];
+  const colors = ["#4b5a36", "#64764c"];
 
   function polar(r, deg) {
     const rad = (deg - 90) * Math.PI / 180;
@@ -216,11 +177,11 @@ function renderWheel() {
       <p class="mt-1" style="color:var(--ink-soft)">${escapeHTML(item.desc)}</p>
       <div class="wheel-compare">
         <div class="compare-box compare-bad">
-          <strong style="color:var(--terra-deep)">⚠ Şiddet Örneği</strong>
+          <strong style="color:var(--terra-deep)">Şiddet Örneği</strong>
           <p>${escapeHTML(item.bad)}</p>
         </div>
         <div class="compare-box compare-good">
-          <strong style="color:var(--ok)">✓ Sağlıklı Karşılığı</strong>
+          <strong style="color:var(--ok)">Sağlıklı Karşılığı</strong>
           <p>${escapeHTML(item.good)}</p>
         </div>
       </div>
@@ -260,7 +221,7 @@ function renderWheel() {
   }
 
   markup += `
-    <circle cx="${cx}" cy="${cy}" r="${rInner}" fill="#c9583e" stroke="#f6f4ee" stroke-width="3"></circle>
+    <circle cx="${cx}" cy="${cy}" r="${rInner}" fill="#c5553b" stroke="#f6f4ee" stroke-width="3"></circle>
     <text x="${cx}" y="${cy - 5}" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" letter-spacing="0.06em">GÜÇ VE</text>
     <text x="${cx}" y="${cy + 12}" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700" letter-spacing="0.06em">KONTROL</text>
   `;
@@ -285,7 +246,7 @@ function renderGlossary() {
   const cats = [
     { id: "hepsi", label: "Tümü (10)" },
     { id: "gerceklik", label: "Gerçeklik Çarpıtma" },
-    { id: "kontrol", label: "Kontrol & İzolasyon" },
+    { id: "kontrol", label: "Kontrol ve İzolasyon" },
     { id: "ceza", label: "Duygusal Ceza" },
     { id: "dijital", label: "Dijital Baskı" }
   ];
@@ -328,39 +289,25 @@ function renderGlossary() {
   draw();
 }
 
-function renderStatsAndPapers() {
+function renderStats() {
   const statsEl = document.getElementById("turkeyStats");
-  const papersEl = document.getElementById("researchList");
-  if (statsEl) {
-    turkeyStats.forEach(function (s) {
-      const row = document.createElement("div");
-      row.className = "biomass-row";
-      row.innerHTML = `
-        <span class="biomass-pill" style="background:${s.color}">${escapeHTML(s.val)}</span>
-        <div class="biomass-meta">
-          <span class="biomass-label">${escapeHTML(s.label)}</span>
-          <div class="biomass-bar-track"><div class="biomass-bar-fill" style="width:${s.pct}%;background:${s.color}"></div></div>
-        </div>
-      `;
-      statsEl.appendChild(row);
-    });
-  }
-  if (papersEl) {
-    researchPapers.forEach(function (p) {
-      const row = document.createElement("div");
-      row.className = "paper-row";
-      row.innerHTML = `
-        <div class="paper-title">${escapeHTML(p.title)}</div>
-        <small class="paper-meta">${escapeHTML(p.meta)}</small>
-        <p class="paper-note">${escapeHTML(p.note)}</p>
-      `;
-      papersEl.appendChild(row);
-    });
-  }
+  if (!statsEl) return;
+  turkeyStats.forEach(function (s) {
+    const row = document.createElement("div");
+    row.className = "biomass-row";
+    row.innerHTML = `
+      <span class="biomass-pill" style="background:${s.color}">${escapeHTML(s.val)}</span>
+      <div class="biomass-meta">
+        <span class="biomass-label">${escapeHTML(s.label)}</span>
+        <div class="biomass-bar-track"><div class="biomass-bar-fill" style="width:${s.pct}%;background:${s.color}"></div></div>
+      </div>
+    `;
+    statsEl.appendChild(row);
+  });
 }
 
 document.addEventListener("DOMContentLoaded", function () {
   renderWheel();
   renderGlossary();
-  renderStatsAndPapers();
+  renderStats();
 });
