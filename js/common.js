@@ -146,7 +146,7 @@ const VISITOR_KEY = "toplam-ziyaretci";
     const dropBtn = document.getElementById("toolsDropdownBtn");
     if (dropdown && dropBtn) {
       dropBtn.addEventListener("click", function (e) {
-        if (window.innerWidth > 1060) {
+        if (window.innerWidth > 1160) {
           e.preventDefault();
           const isOpen = dropdown.classList.toggle("open");
           dropBtn.setAttribute("aria-expanded", String(isOpen));
