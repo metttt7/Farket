@@ -212,6 +212,15 @@ const VISITOR_KEY = "toplam-ziyaretci";
       });
     }
 
+    const navWrap = document.querySelector(".navbar-wrap");
+    if (navWrap) {
+      const syncNavScroll = function () {
+        navWrap.classList.toggle("is-scrolled", window.scrollY > 36);
+      };
+      syncNavScroll();
+      window.addEventListener("scroll", syncNavScroll, { passive: true });
+    }
+
     initVisitorCounter();
     mountCookieBanner();
   });
